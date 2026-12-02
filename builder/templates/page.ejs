@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title><%= title %> | TurboWarp Documentation</title>
+    <title><%= title %> | NitroBolt Documentation</title>
     <% if (description) { %>
       <meta name="description" content="<%= description %>">
       <meta property="og:description" content="<%= description %>">
     <% } %>
-    <meta property="og:title" content="<%= title %> | TurboWarp Documentation">
+    <meta property="og:title" content="<%= title %> | NitroBolt Documentation">
     <meta property="og:url" content="<%= siteURL %><%= route %>">
     <link rel="canonical" href="<%= siteURL %><%= route %>">
     <% if (noindex) { %>
@@ -25,9 +25,14 @@
     <header class="navbar">
       <div class="navbar-inner">
         <a class="navbar-brand" href="/">
-          <img src="/assets/turbowarp.svg" alt="" width="32" height="32">
-          <span>TurboWarp Documentation</span>
+          <img src="/favicon.ico" alt="" width="32" height="32">
+          <span>NitroBolt Documentation</span>
         </a>
+        <nav class="navbar-links" aria-label="External links">
+          <a href="https://types.nitrobolt.org/">Types</a>
+          <a href="https://github.com/Nitro-Bolt">GitHub</a>
+          <a href="https://nitrobolt.org/">NitroBolt</a>
+        </nav>
         <form class="search-form navbar-search" action="/search" role="search">
           <input type="search" name="q" placeholder="Search" aria-label="Search documentation" autocomplete="off">
         </form>

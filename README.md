@@ -1,25 +1,23 @@
-# TurboWarp Docs
+# NitroBolt Docs
 
-https://docs.turbowarp.org/
+https://docs.nitrobolt.org/
 
-This repository contains documentation for TurboWarp.
+This repository contains documentation for NitroBolt.
 
 ## Writing content
 
-If you found a typo or have a suggestion to improve the pages, the easiest way to get it resolved is to post about it on the Scratch profile https://scratch.mit.edu/users/GarboMuffin/#comments or in GitHub issues https://github.com/TurboWarp/docs/issues/new. Alternatively, you can submit a pull request yourself containing a fix.
+If you find a typo or have a suggestion, open an issue at https://github.com/Nitro-Bolt/docs/issues/new or submit a pull request with a fix.
 
-If you'd like to write a new page, we'd prefer that you ask us first before you spend much time writing.
+Documentation pages are in the `docs` folder. Static assets and runnable extension examples are in `static`.
 
-## Local Development
+## Local development
 
-Documentation is inside the `docs` folder, generally that is all you will have to touch.
-
-To convert the markdown into a website, we have a custom static site generator also maintained in this repo in the `builder` folder.
+The site uses a custom static site generator in the `builder` folder.
 
 ```bash
-npm ci
-# For development -> open http://localhost:3000/
-npm start
-# For production -> see build folder
-npm run build
+pnpm install --frozen-lockfile
+# Open http://localhost:3000/
+pnpm start
+# Generate the production site in build/
+pnpm build
 ```

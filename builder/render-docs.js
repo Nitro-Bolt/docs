@@ -182,11 +182,8 @@ md.renderer.rules.fence = (tokens, idx, options, env) => {
     if (extensionMatch) {
       const name = extensionMatch[1];
       env.addExampleExtension(name, token.content);
-      // Unsandboxed extensions have to be loaded from extensions.turbowarp.org, which has its own copy.
-      const extensionURL = name.startsWith("unsandboxed/")
-        ? `https://extensions.turbowarp.org/docs-examples/${name}.js`
-        : `${env.origin}/example-extensions/${name}.js`;
-      const tryURL = `https://turbowarp.org/editor?extension=${extensionURL}`;
+      const extensionURL = `${env.origin}/example-extensions/${name}.js`;
+      const tryURL = `https://nitrobolt.org/editor?extension=${extensionURL}`;
       const { code, highlightedLines } = removeHighlightComments(token.content);
       return renderCodeBlock(code, "js", {
         highlightedLines,
@@ -195,8 +192,11 @@ md.renderer.rules.fence = (tokens, idx, options, env) => {
       });
     }
 
+    const languageMatch = language.match(/^(\S+)(?: title="([^"]+)")?$/);
+    const codeLanguage = languageMatch?.[1] === "text" ? "" : languageMatch?.[1] || language;
+    const titleHTML = languageMatch?.[2] ? escapeHTML(languageMatch[2]) : undefined;
     const { code, highlightedLines } = removeHighlightComments(token.content);
-    return renderCodeBlock(code, language, { highlightedLines });
+    return renderCodeBlock(code, codeLanguage, { highlightedLines, titleHTML });
   } catch (e) {
     env.errors.push(`${env.page.name}: ${e.message}`);
     return "";

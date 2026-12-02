@@ -1,68 +1,43 @@
-# Help Translate TurboWarp
+# Help Translate NitroBolt
 
-We're looking for people to help translate TurboWarp into languages other than English. If that interests you, read on.
+NitroBolt is translated by volunteers through Transifex. You can help make the editor and its extensions available to more people by translating them into a language you know well.
 
-## Requirements to join as a translator {#requirements}
+## Requirements
 
- - You must be **FLUENT IN THE ENGLISH LANGUAGE**.
- - For example, you’re fluent if you can use TurboWarp in English, or if you understand griffpatch’s videos. If you struggle to understand sentences without a translator, you’re not fluent.
- - You must be a **NATIVE SPEAKER** of the language you want to translate to.
- - You must have an email address, which you should ideally check at least once a week.
- - You must own an account on [scratch.mit.edu](https://scratch.mit.edu/).
+- You should be fluent in English so you can understand the source text.
+- You should be a native speaker of the language you want to translate, or fluent enough to use that language every day.
+- You need an email address and a Transifex account.
 
-If you’re not a native speaker but consider yourself fluent enough, you may also request to join. Keep in mind taking some language classes does not make you fluent. If you wouldn’t change your smartphone’s system language to it, you’re not fluent enough!
+Do not submit machine translations as your own work. Automated translations often miss context, especially for block labels and technical terms.
 
-We only support languages that Scratch itself supports. Support for RTL languages such as Arabic and Hebrew is currently a work-in-progress. They should mostly work in the editor, but places like the desktop app and packager require additional changes. Efforts to improve this will be prioritized when some more translations are written.
+## Join the translation team
 
-## Steps to join as a translator {#request-to-join}
+1. Open the [NitroBolt open-source translator signup](https://explore.transifex.com/nitrobolt/nitrobolt/).
+2. Continue with GitHub to create or sign in to your Transifex account using GitHub SSO.
+3. Select the language you want to translate.
+4. Submit your request and wait for it to be accepted.
 
-### 1. Verify your Scratch account
+If your language is not available, request it through Transifex. A team manager will review the request before adding it.
 
-1. Visit [this Scratch studio](https://scratch.mit.edu/studios/33665222/comments) with your Scratch account.
-2. Send a studio comment indicating the language you want to translate to (for example, `Greek`).  
-    ![](./assets/scratch-req-language.png)
+## Translate NitroBolt
 
-If you don’t own a Scratch account, please send an email to contact@turbowarp.org instead.
+After joining the team, open the NitroBolt project and select a resource:
 
-### 2. Create a Transifex account
+- `interface` contains text from the editor interface.
+- `blocks` contains block text added by NitroBolt.
+- `extensions` contains text from built-in extensions added by NitroBolt.
+- `paint-editor` contains text added to the paint editor.
+- `extension-runtime` contains block text from NitroBolt's extension gallery.
+- `extension-metadata` contains extension names and descriptions from the extension gallery.
 
-1. Go to [Transifex open-source Sign up](https://app.transifex.com/signup/open-source/?join_org=turbowarp&join_project=turbowarp).  
-1. You will be shown Transifex's "Sign up" screen. **DO NOT sign up with Google.**  
-1. In the "business email" field, enter your email (it can be Gmail, Outlook, or any other).
-1. In the "username" field, we highly recommend you enter your Scratch username, or a slight variation of it.  
-For example, if your Scratch username is `john_walker954`, your Transifex username can be exactly the same (`john_walker954`) or `john_walker954_scratch`.
-1. In the "password" field, enter a password.
-1. Click the "Sign up" button.
-1. You'll be asked for your First name and Last name.  
-\- In the **First name**, we recommend you enter your Scratch username.  
-\- In the **Last name**, we recommend you enter the language you want to translate to (for example, `Greek`).
-1. In the "languages you speak" field, select at least one language you're fluent with (for example, English).
-1. Click the "Let's get started" button.
-1. Continue with the "requesting a language" steps below.
+Translate the meaning of each string naturally instead of translating each word literally. Preserve placeholders such as `{name}`, `%1`, `[TEXT]`, and `[VALUE]` exactly. Developer comments provide context when a string could have more than one meaning.
 
-If you already own a Transifex account and don’t want to create a new one, please send an email to translation@turbowarp.org indicating your Transifex account’s username. Then, continue with the "requesting a language" section below.
+## Reviews and updates
 
-### 3. Requesting a language
+Trusted contributors can be assigned as reviewers for a language. The main NitroBolt editor only imports reviewed translations, so new editor translations must be approved before they appear in NitroBolt. Extension gallery translations are imported once they have been translated.
 
-1. Make sure you’re logged in to Transifex. If you just signed up, you are already logged in.
-2. Go to [TurboWarp's Transifex page](https://app.transifex.com/join/?o=turbowarp&p=turbowarp&t=opensource).
-3. You’ll be prompted to choose the language you want to translate to.
-4. Choose one of the languages which are "available to join". We do not support languages that are not available to join.  
-    ![](./assets/transifex-req-language.png)
-5. Click the "Join Project" button.
-6. Wait until your request is accepted.
+Translation updates are synchronized automatically every Monday at 00:00 UTC. A translation may take until the next successful sync and deployment to appear in NitroBolt.
 
-:::tip
-If your request is accepted, you’ll receive an email from Transifex. We usually review requests every 48 hours.
-:::
+## Help
 
-:::warning
-If your request is denied, you’ll receive an email. If you believe this was a mistake, please send an email to contact@turbowarp.org indicating your Transifex username. See below for other contact methods. 
-:::
-
-## Help or contact
-
-If you have any questions about translating, you may choose one of the following options:
-
- - Send an email to contact@turbowarp.org.
- - [Open a discussion on GitHub](https://github.com/TurboWarp/scratch-gui/discussions) (GitHub account required).
+If you have a question, [open an issue in the NitroBolt documentation repository](https://github.com/Nitro-Bolt/docs/issues/new).

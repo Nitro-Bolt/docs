@@ -7,14 +7,14 @@
   --text-muted: #555;
   --background: #fff;
   --border: #ccc;
-  --accent: #ff4c4c;
-  --navbar: #ff4c4c;
+  --accent: #ff5726;
+  --navbar: #ff5726;
   --link: #0000ee;
   --link-visited: #551a8b;
   --code-background: #eee;
   --code-title-background: #f3f3f3;
   --hover: rgba(0, 0, 0, 0.05);
-  --sidebar-current: rgba(255, 76, 76, 0.12);
+  --sidebar-current: rgba(255, 87, 38, 0.12);
   --highlighted-line: rgba(255, 215, 0, 0.25);
   --search-match: rgba(255, 215, 0, 0.35);
   --search-input-background: rgba(255, 255, 255, 0.9);
@@ -44,7 +44,7 @@
     --code-background: #2a2a2a;
     --code-title-background: #252525;
     --hover: rgba(255, 255, 255, 0.07);
-    --sidebar-current: rgba(255, 76, 76, 0.18);
+    --sidebar-current: rgba(255, 87, 38, 0.18);
     --highlighted-line: rgba(255, 255, 255, 0.1);
     --search-match: rgba(255, 215, 0, 0.3);
     --search-input-background: var(--background);
@@ -101,9 +101,21 @@ a:where(:visited) {
 .navbar-brand img {
   flex-shrink: 0;
 }
+.navbar-links {
+  display: flex;
+  gap: 0.9rem;
+  margin-left: auto;
+}
+.navbar-links a {
+  color: inherit;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.navbar-links a:hover {
+  text-decoration: underline;
+}
 .navbar-search {
   position: relative;
-  margin-left: auto;
 }
 .navbar-search input {
   font: inherit;
@@ -201,6 +213,9 @@ a:where(:visited) {
   .navbar-search {
     margin-left: 0;
     width: 100%;
+  }
+  .navbar-links {
+    margin-left: 0;
   }
   .navbar-search input {
     width: 100%;

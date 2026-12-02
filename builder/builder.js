@@ -13,7 +13,7 @@ import { parseFrontMatter, renderDocs } from "./render-docs.js";
  * @typedef {Record<string, string|Buffer>} Files
  */
 
-export const SITE_URL = "https://docs.turbowarp.org";
+export const SITE_URL = "https://docs.nitrobolt.org";
 export const DEVELOPMENT_PORT = +process.env.PORT || 3000;
 
 const ROOT = pathUtil.join(import.meta.dirname, "..");
@@ -96,8 +96,8 @@ export const build = (mode) => {
 
   addFile(
     "/assets/scratchblocks.js",
-    fs.readFileSync(fileURLToPath(import.meta.resolve("@turbowarp/scratchblocks"))),
-    "@turbowarp/scratchblocks"
+    fs.readFileSync(fileURLToPath(import.meta.resolve("@nitro-bolt/scratchblocks"))),
+    "@nitro-bolt/scratchblocks"
   );
 
   const pages = listFiles(docsRoot)

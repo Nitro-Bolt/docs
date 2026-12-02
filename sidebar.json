@@ -1,93 +1,56 @@
 [
   {
-    "label": "General",
+    "label": "Website",
     "items": [
-      "cloud-variables",
-      "embedding",
-      "unshared-projects",
-      "scratch-accounts",
-      "farbling",
-      "url-parameters"
+      "website/embedding",
+      "website/javascript",
+      "website/url-parameters"
     ]
   },
   {
-    "label": "Advanced Settings",
+    "label": "Extension APIs",
     "items": [
-      "custom-fps",
-      "interpolation",
-      "high-quality-pen",
-      "remove-fencing",
-      "remove-misc-limits",
-      "infinite-clones",
-      "warp-timer",
-      "custom-stage-size",
-      "disable-compiler"
+      "extensions/sandbox",
+      "extensions/switches",
+      "extensions/packs",
+      "extensions/custom-types",
+      "extensions/custom-shapes",
+      {
+        "label": "Inputs",
+        "items": [
+          "extensions/inputs/string-inputs",
+          "extensions/inputs/slider-inputs",
+          "extensions/inputs/objects-and-arrays",
+          "extensions/inputs/duplicate-on-drag",
+          "extensions/inputs/extendables",
+          "extensions/inputs/branches"
+        ]
+      },
+      {
+        "label": "Advanced",
+        "items": [
+          "extensions/advanced/extra-menu-properties",
+          "extensions/advanced/dependent-dropdowns",
+          "extensions/advanced/mutator-dropdowns",
+          "extensions/advanced/dual-blocks",
+          "extensions/advanced/extra-block-types",
+          "extensions/advanced/block-metadata",
+          "extensions/advanced/extension-storage",
+          "extensions/advanced/compiler"
+        ]
+      }
     ]
   },
   {
-    "label": "Compiler",
+    "label": "Custom Addons",
+    "link": "addons/introduction",
     "items": [
-      "how",
-      "javascript",
-      "new-compiler"
-    ]
-  },
-  {
-    "label": "New blocks",
-    "items": [
-      "return",
-      "blocks",
-      "cors"
+      "addons/getting-started",
+      "addons/assorted-apis"
     ]
   },
   {
     "label": "Contribute",
-    "items": [
-      "translate",
-      "donate"
-    ]
-  },
-  {
-    "label": "Packager",
-    "link": "packager/index",
-    "items": [
-      "packager/embedding",
-      "packager/commercial-use",
-      "packager/dynamic-stage-resize",
-      "packager/special-cloud-behaviors",
-      "packager/offline"
-    ]
-  },
-  {
-    "label": "Desktop App",
-    "items": [
-      "desktop/rich-presence"
-    ]
-  },
-  {
-    "label": "Development",
-    "link": "development/index",
-    "items": [
-      {
-        "label": "Custom Extension Tutorial",
-        "items": [
-          "development/extensions/introduction",
-          "development/extensions/hello-world",
-          "development/extensions/inputs",
-          "development/extensions/async",
-          "development/extensions/sandbox",
-          "development/extensions/unsandboxed",
-          "development/extensions/better-development-server",
-          "development/extensions/assorted-apis",
-          "development/extensions/hats",
-          "development/extensions/compatibility",
-          "development/extensions/share",
-          "development/extensions/wrapping-up"
-        ]
-      },
-      "development/getting-started",
-      "development/globals",
-      "development/scratchx"
-    ]
+    "items": ["translate"]
   }
 ]
