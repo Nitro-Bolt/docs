@@ -20,7 +20,7 @@ Please do not use cloud variables to make unmoderated chat rooms.
 
 Bots must provide a valid [`User-Agent`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent) header in their connection. That includes contact information (such as an email address, GitHub issue page, etc.) and the name and version of the cloud variable library being used (if applicable). Exact syntax does not matter; it just needs to be readable by humans. Here are some examples of good user agents:
 
-- `multiplayer leaderboard bot by https://github.com/CubesterYT`
+- `multiplayer leaderboard bot by https://github.com/nitrocanister`
 - `cloud-variable-library/1.0.1 contact@example.com`
 
 The only exception is if your bot is running in a browser where you can't control the user agent. In this case, your browser will automatically include other headers like `Origin` with the name of your website anyway. Pretending to be a browser is not okay and is easy to detect.
