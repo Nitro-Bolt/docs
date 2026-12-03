@@ -1,20 +1,6 @@
-# Cloud Variables
+# Cloud Servers
 
-NitroBolt uses [TurboWarp](https://turbowarp.org)'s cloud variable server by default, which can be used to create projects that interact with the cloud.
-
-## What is a cloud variable?
-
-A cloud variable is a special type of variable that is stored on the cloud. Updating it on one client instantly updates it across all clients. These variables have more limitations than regular variables:
-- Length limit of 100,000 characters
-- Can only store numbers
-- Sensing colors or motion using the video sensing extension is disabled when cloud variables or custom extensions are used
-- Cloud variables become "disabled" when the project is opened in the NitroBolt editor, meaning they stop receiving and sending updates to the cloud. This is to preserve project safety.
-
-:::warning
-Cloud variables may be reset when the cloud server restarts, or when nobody interacts with the project for a short period of time. Because of this, it is not recommended to use cloud variables to store persistent data.
-:::
-
-Please do not use cloud variables to make unmoderated chat rooms.
+This page is intended for bot developers, advanced users, and cloud variable library developers.
 
 ## User Agents
 

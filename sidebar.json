@@ -2,9 +2,16 @@
   {
     "label": "General",
     "items": [
-      "general/cloud-variables",
       "general/javascript",
       "general/url-parameters"
+    ]
+  },
+  {
+    "label": "The Cloud",
+    "items": [
+      "cloud/variables",
+      "cloud/special",
+      "cloud/servers"
     ]
   },
   {
