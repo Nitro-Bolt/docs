@@ -1,10 +1,18 @@
 [
   {
-    "label": "Website",
+    "label": "General",
     "items": [
-      "website/embedding",
-      "website/javascript",
-      "website/url-parameters"
+      "general/cloud-variables",
+      "general/javascript",
+      "general/url-parameters"
+    ]
+  },
+  {
+    "label": "Project Distribution",
+    "items": [
+      "distribution/packager",
+      "distribution/embedding",
+      "distribution/commercial-use"
     ]
   },
   {

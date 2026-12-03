@@ -26,7 +26,7 @@ Here is a live example of an embed:
 }}></iframe>
 
 ## URL Parameters
-All [standard URL parameters](./url-parameters.md) are still available. You can use these to control usernames and other things. Additionally, there also some special parameters only available in embeds:
+All [standard URL parameters](../general/url-parameters.md) are still available. You can use these to control usernames and other things. Additionally, there also some special parameters only available in embeds:
 
 ### `autoplay`
 Embeds support the `autoplay` parameter, which will automatically start the project as soon as it loads. Note that sound blocks may not work until the user interacts with the project.
