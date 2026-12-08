@@ -23,6 +23,12 @@
     ]
   },
   {
+    "label": "Project Settings",
+    "items": [
+      "disable-error-catching"
+    ]
+  },
+  {
     "label": "Extension APIs",
     "items": [
       "extensions/sandbox",
