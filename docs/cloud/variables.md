@@ -12,7 +12,12 @@ Additional restrictions on cloud behaviors include the following:
 - Cloud variables become "disabled" when the project is opened in the NitroBolt editor, meaning they stop receiving and sending updates to the cloud. This is to preserve project safety.
 - On the web version of NitroBolt, cloud variables will not work until the project is [packaged](../distribution/packager.md). On [NitroBolt Desktop](https://desktop.nitrobolt.org), cloud variables sync between all other NitroBolt Desktop windows on the computer until the project is packaged.
 - Please do not use cloud variables to make unmoderated chat rooms.
+- There are no public cloud variable history logs.
 
 :::warning
-Cloud variables may be reset when the cloud server restarts, or when nobody interacts with the project for a short period of time. Because of this, it is not recommended to use cloud variables to store persistent data.
+Cloud variables are currently saved for up to 30 days of inactivity. This is experimental and may change, so cloud variables should not be treated as permanent storage.
 :::
+
+## Bots and custom clients
+
+TurboWarp allows bots and custom cloud clients, but requires them to identify themselves and use the service responsibly. See [TurboWarp's advanced cloud variable documentation](https://docs.turbowarp.org/cloud-variables#advanced) for protocol details, User-Agent requirements, project IDs, connection management, buffering, and debugging guidance.
