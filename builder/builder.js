@@ -4,6 +4,7 @@ import * as pathUtil from "node:path";
 import { fileURLToPath } from "node:url";
 import renderTemplate from "./render-template.js";
 import { parseFrontMatter, renderDocs } from "./render-docs.js";
+import { escapeHTML } from "./highlight.js";
 
 /**
  * @typedef {'development'|'production'} Mode
@@ -179,10 +180,10 @@ export const build = (mode) => {
       ...data,
     });
 
-  const renderPage = ({ contentHTML, ...data }) =>
+  const renderPage = ({ contentHTML, tableOfContentsHTML, ...data }) =>
     renderShell({
       ...data,
-      bodyHTML: renderTemplate("docs.ejs", { sidebar, route: data.route, contentHTML }),
+      bodyHTML: renderTemplate("docs.ejs", { sidebar, route: data.route, contentHTML, tableOfContentsHTML }),
     });
 
   for (const page of pages) {
@@ -191,6 +192,9 @@ export const build = (mode) => {
       description: page.description,
       route: page.route,
       contentHTML: page.html,
+      tableOfContentsHTML: page.searchSections.length > 2 ?
+        `<h3>Table of Contents</h3>${page.searchSections.map(section => `<a href="#${section.id}" class="${section.tag}">${section.heading}</a>`).join("")}`
+        : "",
       usesScratchblocks: page.usesScratchblocks,
     });
     addFile(routeToOutputPath(page.route), html, page.name);
@@ -220,6 +224,7 @@ export const build = (mode) => {
       title: "Search",
       route: "/search",
       contentHTML: renderTemplate("search.ejs", {}),
+      tableOfContentsHTML: "",
       noindex: true,
     }),
     "search page"
@@ -231,6 +236,7 @@ export const build = (mode) => {
       title: "Page Not Found",
       route: "/404",
       contentHTML: renderTemplate("not-found.ejs", {}),
+      tableOfContentsHTML: "",
       noindex: true,
     }),
     "404 page"

@@ -26,11 +26,11 @@
 
   --sidebar-width: 250px;
   --layout-gap: 2.5rem;
-  --content-width: 800px;
+  --content-width: 900px;
   --layout-padding: 1rem;
   --navbar-height: 3rem;
   /* Exactly fits the sidebar and content, so the navbar lines up with both edges */
-  --layout-width: calc(var(--sidebar-width) + var(--layout-gap) + var(--content-width) + 2 * var(--layout-padding));
+  --layout-width: calc(2 * var(--sidebar-width) + 2 * var(--layout-gap) + var(--content-width) + 2 * var(--layout-padding));
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -183,6 +183,65 @@ a:where(:visited) {
 }
 .sidebar-toggle {
   display: none;
+}
+#toc {
+  padding-top: 1.75rem;
+}
+#toc h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+#toc a[href="#"] {
+  display: none;
+}
+#toc a.h2 {
+  font-size: 0.9rem;
+}
+#toc :is(a.h3, a.h4, a.h5, a.h6) {
+  position: relative;
+  font-size: 0.8rem;
+
+  &::before {
+    content: "";
+    background-color: var(--border);
+    height: 100%;
+    width: 1px;
+    position: absolute;
+    top: 0;
+    pointer-events: none;
+  }
+}
+
+#toc a.h3 {
+  margin-inline-start: 1rem;
+
+  &::before {
+    left: -0.5rem;
+  }
+}
+
+#toc a.h4 {
+  margin-inline-start: 2rem;
+
+  &::before {
+    left: -1.5rem;
+  }
+}
+
+#toc a.h5 {
+  margin-inline-start: 3rem;
+
+  &::before {
+    left: -2.5rem;
+  }
+}
+
+#toc a.h6 {
+  margin-inline-start: 4rem;
+
+  &::before {
+    left: -3.5rem;
+  }
 }
 
 @media (min-width: 801px) {

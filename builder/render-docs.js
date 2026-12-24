@@ -258,7 +258,7 @@ const getSearchSections = (tokens) => {
     if (token.type === "heading_open") {
       const id = token.attrGet("id");
       if (id) {
-        sections.push({ id, heading: getPlainText(tokens[i + 1].children).trim(), text: "" });
+        sections.push({ id, heading: getPlainText(tokens[i + 1].children).trim(), text: "", tag: token.tag });
       }
       i++;
     } else if (token.type === "inline") {
