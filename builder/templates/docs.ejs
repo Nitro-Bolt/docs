@@ -37,9 +37,11 @@
     <%- contentHTML %>
   </main>
 
-  <aside class="sidebar" id="toc">
-    <nav aria-label="Table of Contents">
-      <%- tableOfContentsHTML %>
-    </nav>
-  </aside>
+  <% if (tableOfContentsHTML !== "") { %>
+    <aside class="sidebar" id="toc">
+      <nav aria-label="Table of Contents">
+        <%- tableOfContentsHTML %>
+      </nav>
+    </aside>
+  <% } %>
 </div>

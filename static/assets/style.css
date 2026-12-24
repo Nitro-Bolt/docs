@@ -25,12 +25,13 @@
   --danger: #d1242f;
 
   --sidebar-width: 250px;
+  --table-of-contents-width: 220px;
   --layout-gap: 2.5rem;
   --content-width: 900px;
   --layout-padding: 1rem;
   --navbar-height: 3rem;
   /* Exactly fits the sidebar and content, so the navbar lines up with both edges */
-  --layout-width: calc(2 * var(--sidebar-width) + 2 * var(--layout-gap) + var(--content-width) + 2 * var(--layout-padding));
+  --layout-width: calc(var(--sidebar-width) + var(--table-of-contents-width) + 2 * var(--layout-gap) + var(--content-width) + 2 * var(--layout-padding));
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -186,6 +187,7 @@ a:where(:visited) {
 }
 #toc {
   padding-top: 1.75rem;
+  width: var(--table-of-contents-width);
 }
 #toc h3 {
   margin-top: 0;
