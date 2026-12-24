@@ -192,6 +192,18 @@ md.renderer.rules.fence = (tokens, idx, options, env) => {
       });
     }
 
+    // eg. ```json example
+    const exampleMatch = language.match(/^(\S+) example$/);
+    if (exampleMatch) {
+      const language = exampleMatch[1];
+      const { code, highlightedLines } = removeHighlightComments(token.content);
+      return renderCodeBlock(code, language, {
+        highlightedLines,
+        lineNumbers: false,
+        titleHTML: `<center>Example</center>`,
+      });
+    }
+
     const languageMatch = language.match(/^(\S+)(?: title="([^"]+)")?$/);
     const codeLanguage = languageMatch?.[1] === "text" ? "" : languageMatch?.[1] || language;
     const titleHTML = languageMatch?.[2] ? escapeHTML(languageMatch[2]) : undefined;

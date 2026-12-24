@@ -29,6 +29,14 @@
     ]
   },
   {
+    "label": "Specifications",
+    "items": [
+      "spec/project-file",
+      "spec/sprite-file",
+      "spec/target-json"
+    ]
+  },
+  {
     "label": "Extension APIs",
     "items": [
       "extensions/sandbox",
