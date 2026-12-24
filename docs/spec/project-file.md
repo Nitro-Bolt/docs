@@ -22,7 +22,7 @@ Here is a list of files you may find inside the ZIP archive:
 These additional properties may not be present.
 - `folders` - An array of [folder objects](#folders).
 - `extensionURLs` - An object where the keys are extension IDs and their respective values are data URLs for the extension's code.
-- `projectOptions` - A [project options object](#project-options).
+- `projectOptions` - [Project settings](../project-settings.md) in an object. The internal IDs of settings correspond to object keys.
 - `meta` - A [metadata object](#metadata).
 
 ### Folders
@@ -68,79 +68,6 @@ A monitor is a variable, list, or table which is displayed on the stage. Each mo
       "visible": true
     }
   ]
-}
-```
-
-### Project Options
-There are too options to list in detail here, but here is an example with all fields present as well as their default values.
-
-```json example
-{
-  "projectOptions": {
-    "framerate": 30,
-    "runtimeOptions": {
-      "maxClones": 300,
-      "miscLimits": true,
-      "fencing": true
-    },
-    "packagerOptions": {
-      "resizeMode": "preserve-ratio",
-      "autoplay": false,
-      "username": "player####",
-      "closeWhenStopped": false,
-      "customCSS": "",
-      "customJS": "",
-      "appearanceBackground": "#000000",
-      "appearanceForeground": "#ffffff",
-      "appearanceAccent": "#ff5726",
-      "loadingScreenProgressBar": true,
-      "loadingScreenText": "",
-      "loadingScreenImageMode": "normal",
-      "loadingScreenImage": null,
-      "controlsGreenFlag": false,
-      "controlsPause": false,
-      "controlsStopAll": false,
-      "controlsFullscreen": false,
-      "monitorsEditableLists": false,
-      "monitorsVariableColor": "#ff8c1a",
-      "monitorsListColor": "#fc662c",
-      "compilerEnabled": true,
-      "compilerWarpTimer": false,
-      "packagedRuntime": true,
-      "target": "html",
-      "appIcon": null,
-      "appPackageName": "project",
-      "appWindowTitle": "",
-      "appWindowMode": "window",
-      "appVersion": "1.0.0",
-      "appEscapeBehavior": "unfullscreen-only",
-      "appWindowControls": "default",
-      "appBackgroundThrottling": false,
-      "chunksGamepad": false,
-      "chunksPointerlock": false,
-      "cloudMode": "ws",
-      "cloudHost": "wss://clouddata.turbowarp.org",
-      "specialCloudBehaviors": false,
-      "unsafeCloudBehaviors": false,
-      "cursorType": "auto",
-      "cursorCustom": null,
-      "cursorCenterX": 0,
-      "cursorCenterY": 0,
-      "steamworksAppId": "480",
-      "steamworksOnError": "warning",
-      "richPresenceOnError": "warning",
-      "extensionPermissions": "all",
-      "bakeExtensions": true,
-      "maxTextureDimension": 2048
-    },
-    "compilerOptions": {
-      "catchErrors": false
-    },
-    "interpolation": false,
-    "hq": false,
-    "width": 480,
-    "height": 360
-  }
 }
 ```
 

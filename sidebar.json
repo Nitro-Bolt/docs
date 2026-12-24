@@ -24,6 +24,7 @@
   },
   {
     "label": "Project Settings",
+    "link": "project-settings",
     "items": [
       "disable-error-catching"
     ]
