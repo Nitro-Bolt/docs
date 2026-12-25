@@ -3,7 +3,8 @@
     "label": "General",
     "items": [
       "general/javascript",
-      "general/url-parameters"
+      "general/url-parameters",
+      "webgl"
     ]
   },
   {

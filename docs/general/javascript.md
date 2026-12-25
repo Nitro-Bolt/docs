@@ -7,4 +7,4 @@ If you really are interested in viewing the compiled JavaScript, run this in the
 ```js
 vm.enableDebug();
 ```
-The JavaScript will then be logged to the console when it gets compiled.
+The JavaScript will then be logged to the console when it gets compiled. See [TurboWarp's compiler guide](https://docs.turbowarp.org/how) for annotated examples of the compiler NitroBolt builds on.

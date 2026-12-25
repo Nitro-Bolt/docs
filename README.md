@@ -19,5 +19,6 @@ pnpm install --frozen-lockfile
 # Open http://localhost:3000/
 pnpm start
 # Generate the production site in build/
-pnpm build
+pnpm run build-production
+
 ```
