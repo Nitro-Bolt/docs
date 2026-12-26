@@ -69,7 +69,7 @@ This page provides a brief overview of all project settings and a "Learn More" l
 |Cloud mode|`packagerOptions.cloudMode`|`"ws"`|Controls how NitroBolt handles [cloud variables](./cloud/variables.md) in the project. Possible values are `"ws"`, `"local"`, `""`, and `"custom"`.|
 |Cloud host|`packagerOptions.cloudHost`|`"wss://clouddata.turbowarp.org"`|The WebSocket URL for the [cloud variable server](./cloud/servers.md) the project uses.|
 |Special cloud behaviors|`packagerOptions.specialCloudBehaviors`|`false`|Enables [special cloud behaviors](./cloud/special.md) for the project.|
-|Unsafe cloud behaviors|`packagerOptions.unsafwCloudBehaviors`|`false`|Enables [unsafe cloud behaviors](./cloud/special.md#eval) for the project.|
+|Unsafe cloud behaviors|`packagerOptions.unsafeCloudBehaviors`|`false`|Enables [unsafe cloud behaviors](./cloud/special.md#eval) for the project.|
 
 ## Advanced
 
