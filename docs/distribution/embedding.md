@@ -32,7 +32,7 @@ All [standard URL parameters](../url-parameters.md) are still available. You can
 Embeds support the `autoplay` parameter, which will automatically start the project as soon as it loads. Note that sound blocks may not work until the user interacts with the project.
 
 ### `settings-button`
-You can optionally enable a settings button in embeds that opens a menu similar to the "Advanced Settings" menu found in the editor.
+You can optionally enable a settings button in embeds that opens the same "Project Settings" menu found in the editor, though only runtime settings are available.
 
 ### `fullscreen-background`
 Outside of fullscreen mode, the embed is transparent so you can style the parent element if you want to change the background color. In fullscreen mode, the embed will either use a white or an almost black color depending on whether the user's computer is configured to dark mode or not. To override this behavior, set the fullscreen-background parameter to a CSS color value like `black` or `rgb(50,90,100)`.
