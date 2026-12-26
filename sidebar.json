@@ -2,8 +2,8 @@
   {
     "label": "General",
     "items": [
-      "general/javascript",
-      "general/url-parameters",
+      "download-js",
+      "url-parameters",
       "webgl"
     ]
   },

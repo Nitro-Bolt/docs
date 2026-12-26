@@ -1,1 +1,6 @@
-{}
+{
+  "/website/javascript": "/download-js",
+  "/general/javascript": "/download-js",
+  "/website/url-parameters": "/url-parameters",
+  "/general/url-parameters": "/url-parameters"
+}
