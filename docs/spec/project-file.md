@@ -80,6 +80,19 @@ Each font object has the following properties:
 
 If the font is not a system font, there will also be an `md5ext` property which is the MD5 checksum followed by the appropriate file extension.
 
+```json example
+{
+  "customFonts": [
+    {
+      "system": false,
+      "family": "Pixel",
+      "fallback": "Sans Serif",
+      "md5ext": "a913c715a1105f2ec851c73679277704.otf"
+    },
+  ]
+}
+```
+
 ## Metadata
 This field will likely be the same across all project created in NitroBolt.
 
