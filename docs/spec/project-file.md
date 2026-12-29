@@ -6,7 +6,7 @@ Here is a list of files you may find inside the ZIP archive:
 - `icon.*` - The icon of the project, set in Project Settings > Player.
 - `loading.*` - The image on the loading screen project, set in Project Settings > Player.
 - `cursor.*` - The custom cursor of the project, set in Project Settings > Input.
-- The rest of the files are either costumes/backdrops, sounds, or assets. Their name will correspond to their respective [MD5](https://en.wikipedia.org/wiki/MD5) checksum, followed by the appropriate file extension.
+- The rest of the files are either costumes/backdrops, sounds, assets, or fonts. Their name will correspond to their respective [MD5](https://en.wikipedia.org/wiki/MD5) checksum, followed by the appropriate file extension.
 
 `icon`, `loading`, and `cursor` can be any of the following formats: `png`, `jpg`, `jpeg`, `bmp`, `svg`, `ico`.
 
@@ -22,6 +22,7 @@ Here is a list of files you may find inside the ZIP archive:
 These additional properties may not be present.
 - `folders` - An array of [folder objects](#folders).
 - `extensionURLs` - An object where the keys are extension IDs and their respective values are data URLs for the extension's code.
+- `customFonts` - An array of [font objects](#fonts).
 - `projectOptions` - [Project settings](../project-settings.md) in an object. The internal IDs of settings correspond to object keys.
 - `meta` - A [metadata object](#metadata).
 
@@ -70,6 +71,14 @@ A monitor is a variable, list, or table which is displayed on the stage. Each mo
   ]
 }
 ```
+
+## Fonts
+Each font object has the following properties:
+- `system` - `true` if the font is a system font, `false` otherwise.
+- `family` - The name of the font.
+- `fallback` - The name of the fallback font.
+
+If the font is not a system font, there will also be an `md5ext` property which is the MD5 checksum followed by the appropriate file extension.
 
 ## Metadata
 This field will likely be the same across all project created in NitroBolt.
